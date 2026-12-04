@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Email Spam Classifier
 
 A Flask web app that classifies email text with a
@@ -44,3 +45,6 @@ The included dataset is intentionally small and is only suitable for a
 demonstration. Replace it with a larger, representative, appropriately
 licensed dataset before relying on predictions. Holdout metrics can vary with
 the dataset and do not guarantee real-world performance.
+=======
+# Spam-Email-Classification
+>>>>>>> 22ae5da8b97c780b8abb866b8b70f218dd7dba66
